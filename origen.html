@@ -313,6 +313,34 @@
       opacity: 0;
     }
 
+    /* ── BOTONES DE NAVEGACIÓN (estilo early internet) ── */
+    .nav-buttons {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 8px;
+      padding-top: 24px;
+      border-top: 1px solid #1a1a1a;
+    }
+
+    .nav-buttons a {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 13px;
+      color: var(--fg);
+      text-decoration: none;
+      padding: 10px 16px;
+      border: 1px solid var(--mid);
+      background: transparent;
+    }
+
+    .nav-buttons a:hover {
+      color: #000;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
     /* ── CORNER DECORATION ── */
     .corner {
       position: fixed;
@@ -483,17 +511,12 @@
       </p>
     </div>
 
-  </main>
+    <!-- BOTONES DE NAVEGACIÓN -->
+    <div class="nav-buttons">
+      <a href="index.html">&lt;&lt; volver a la página principal</a>
+      <a href="ecce-pachecco.html">siguiente: Por qué "ecce pachecco"? &gt;&gt;</a>
+    </div>
 
-  <script>
-    /*
-    // Mouse glow
-    const glow = document.getElementById('glow');
-    document.addEventListener('mousemove', e => {
-      glow.style.left = e.clientX + 'px';
-      glow.style.top  = e.clientY + 'px';
-    });
-    */
-  </script>
+  </main>
 </body>
 </html>
